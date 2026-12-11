@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+.claude
+.mcp.json
+.drizzle
+.idea
+.vscode
+*.tsbuildinfo
+dist
+node_modules
+uploads
